@@ -64,17 +64,20 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-VoiceLogPro provides AI‑assisted voice‑to‑PDF daily construction reports for subcontractors. Built by Sipiteno Ltd, it captures on‑site voice notes, optional photos and written notes, then structures them into timestamped PDFs that help crews meet lien‑protection deadlines and defend payment disputes under frameworks like Texas Property Code Chapter 53, NSW Security of Payment Act and the UK Building Safety Act. The service offers a $49 one‑time founding pilot for a crew, with no subscription, aiming to streamline daily reporting for electricians, plumbers and HVAC contractors.
+VoiceLogPro provides an AI‑powered construction daily reporting service that converts voice notes into structured, timestamped PDF reports for subcontractors. It captures weather, timestamps, photos, and compliance documentation for regulations such as Texas Property Code Chapter 53, NSW Security of Payment Act, and the UK Building Safety Act. The platform is built for hands‑on tradespeople to ensure accurate, legally defensible logs without manual data entry.
 
-**Areas:** Construction · Subcontractors · Voice-to-PDF · LegalCompliance · AI
+**Areas:** Company · Construction · VoiceNotes · AI · Compliance · PDF
 
 ## VoiceLogPro on APIs.io
 
 Everything profiled for VoiceLogPro is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/voicelogpro-com/](https://apis.io/providers/voicelogpro-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (4)
 
-- [VoiceLogPro API](https://apis.io/apis/voicelogpro-com/voicelogpro-api/) — Voice-to-PDF daily construction log API.
+- [VoiceLogPro Compliance Check API](https://apis.io/apis/voicelogpro-com/voicelogpro-com-compliance-check-api/) — The Compliance Check API from VoiceLogPro, for compliance check.
+- [VoiceLogPro Generate Pdf API](https://apis.io/apis/voicelogpro-com/voicelogpro-com-generate-pdf-api/) — The Generate Pdf API from VoiceLogPro, for generate pdf.
+- [VoiceLogPro Speech To Text API](https://apis.io/apis/voicelogpro-com/voicelogpro-com-speech-to-text-api/) — The Speech To Text API from VoiceLogPro, for speech to text.
+- [VoiceLogPro Subscribe API](https://apis.io/apis/voicelogpro-com/voicelogpro-com-subscribe-api/) — The Subscribe API from VoiceLogPro, for subscribe.
 
 ### Published properties
 
@@ -108,25 +111,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 17.8** — emerging · rubric 0.27.0 · scored 2026-11-28
+**Kin Score 31.3** — thin · rubric 0.30.0 · scored 2026-11-28
 
 | Facet | Score |
 |---|---|
-| Discoverability | 64.3 |
-| Contract quality | 0.0 |
+| Discoverability | 82.1 |
+| Contract quality | 47.3 |
 | Contract governance | 79.1 |
-| Operational transparency | 10.5 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 2.4 |
 | Access clarity | 0.0 |
 
-**Agent readiness 15.3** — agent-aware
+**Agent readiness 24.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | — |
+| Spec Presence | yes |
 | Agentic Access | unknown |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
@@ -145,6 +148,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 15.5** — Horizontal (data, software, accessibility, platform)
 
